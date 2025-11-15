@@ -1,0 +1,20 @@
+
+select first_name,last_name
+from dbo.musteriler
+where first_name like 'y%ı' and last_name like 'u%u'
+
+select kategoriler.category_name,list_price
+from dbo.urunler
+inner join kategoriler on urunler.category_id=kategoriler.category_id 
+where list_price>(select avg(list_price)from dbo.urunler)
+order by urunler.list_price
+
+
+select product_id
+from dbo.urunler
+where model_year between 2018 and 2019
+
+select avg(list_price)
+from dbo.urunler
+
+YANKI_USLU
